@@ -1061,7 +1061,7 @@ header{background:transparent;color:var(--ink);padding:calc(env(safe-area-inset-
 .rsm{margin:14px 0 0;font-size:14.5px;color:var(--ink)}
 .ris{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.ri{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:99px}
 .ri-bad{background:#fee2e2;color:var(--red)}.ri-warn{background:#fef3c7;color:#92400e}.ri-wait{background:var(--soft);color:var(--mute)}.ri-info{background:#e6effa;color:#1d4f91}
-.rml{flex:1 1 100%;margin:8px 0 0;padding:9px 12px;border-radius:12px;background:#fff8ec;color:#7a4a0a;font-size:13.5px;line-height:1.35;cursor:pointer}.rml b{color:#5b3504;margin-right:4px}.rpl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.rml{grid-column:1/-1;flex:1 1 100%;margin:8px 0 0;padding:9px 12px;border-radius:12px;background:#fff8ec;color:#7a4a0a;font-size:13.5px;line-height:1.35;cursor:pointer}.rml b{color:#5b3504;margin-right:4px}.rpl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
 .rpl li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
 .rpl li i{width:10px;height:10px;border-radius:50%;background:#cfd8cd}.rpl li em{font-style:normal;font-size:12px;font-weight:600;color:var(--mute)}
 .rpl .k-prepare i{background:#0e7a43}.rpl .k-prepare em{color:#0e7a43}.rpl .k-charge i{background:#0b5d35;box-shadow:0 0 0 3px #d5ecdf}.rpl .k-charge em{color:#0b5d35}
@@ -1165,7 +1165,7 @@ header{background:transparent;color:var(--ink);padding:calc(env(safe-area-inset-
 .ubtop{margin:0 0 10px!important}.ubsall{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:48px;margin-top:12px;border-radius:14px;background:#eef4ec;color:var(--g);font-weight:700;font-size:15px}.ubsall svg{width:18px;height:18px}.ubsall:focus-visible{outline:2px solid var(--g2)}
 .ubtbs td,.ubtbs th{font-size:13px}.ubtbs td:nth-child(n+2){text-align:center}
 </style>
-</head>
+<script src="local.js"></script></head>
 <body>
 <div class="app">
 <header>
@@ -1407,7 +1407,7 @@ function build(){
 build();
 
 function live(){
-  const t={wait:'● Connexion…',ok:'● Synchronisé',off:'● Hors ligne',stale:'● Données pas à jour',none:'● Base indisponible'}[navigator.onLine?conn:'off'];
+  const t={wait:'● Connexion…',ok:window.AUBIA_LOCAL?'● Démo · sur cet appareil':'● Synchronisé',off:'● Hors ligne',stale:'● Données pas à jour',none:'● Base indisponible'}[navigator.onLine?conn:'off'];
   const el=$('#live');el.textContent=t;el.classList.toggle('warn',!navigator.onLine||conn!='ok');
 }
 function hero(){
