@@ -1164,6 +1164,7 @@ header{background:transparent;color:var(--ink);padding:calc(env(safe-area-inset-
 .ubtb tr:has(.ubpr){display:grid;grid-template-columns:1fr 64px;align-items:center;border-bottom:1px solid var(--line)}.ubtb tr:has(.ubpr) td{border:0}.ubtb tr:has(.ubpr) td.ubpr{grid-column:1/-1;padding-top:0;text-align:left}.ubtb thead tr:has(.ubpr){display:table-row}.ubpr{min-width:0}.ubsel,.ubnote{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:13.5px;padding:8px}.ubnote{margin-top:5px}
 .ubtop{margin:0 0 10px!important}.ubsall{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:48px;margin-top:12px;border-radius:14px;background:#eef4ec;color:var(--g);font-weight:700;font-size:15px}.ubsall svg{width:18px;height:18px}.ubsall:focus-visible{outline:2px solid var(--g2)}
 .ubtbs td,.ubtbs th{font-size:13px}.ubtbs td:nth-child(n+2){text-align:center}
+.logo{display:block;width:auto;height:26px;margin-bottom:3px}.nh .logo{height:34px;margin-bottom:6px}
 </style>
 <script src="local.js"></script></head>
 <body>
@@ -1171,7 +1172,7 @@ header{background:transparent;color:var(--ink);padding:calc(env(safe-area-inset-
 <header>
   <div class="top">
     <button class="ib" id="menu" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <div class="brand"><b>aubia</b><small id="sub">Relevé du jour</small></div>
+    <div class="brand"><img class="logo" src="img/logo-aubia.svg" alt="aubia" width="78" height="26"><small id="sub">Relevé du jour</small></div>
     <span class="live" id="live" role="status">● Connexion…</span>
   </div>
   <div id="hero"></div>
@@ -1186,7 +1187,7 @@ header{background:transparent;color:var(--ink);padding:calc(env(safe-area-inset-
 <div class="lvok" id="lvok" role="status" hidden></div>
 <div class="scrim" id="scrim"></div>
 <nav id="nav" aria-label="Menu principal">
-  <div class="nh"><b>aubia</b><p>Achats, tournées et demandes</p></div>
+  <div class="nh"><img class="logo" src="img/logo-aubia.svg" alt="aubia" width="102" height="34"><p>Achats, tournées et demandes</p></div>
   <div class="nl" id="nl"></div>
   <div class="nf">Livreur : <b id="who">…</b><br>Relevé <b id="rid"></b></div>
 </nav>
